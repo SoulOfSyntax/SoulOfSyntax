@@ -1,16 +1,26 @@
 # Hey, I'm Brian Shozi 👋
 
-**Aspiring IT Support Technician | Systems Administration | IT Infrastructure**
+**Aspiring IT Support | Systems Administration | Cybersecurity | Software Development**
 
-I'm interested in IT support, systems administration and understanding how business IT environments work. I enjoy learning through hands-on projects and practical troubleshooting.
+I'm interested in IT support, systems administration and understanding how business IT environments work. I enjoy learning through hands-on projects, building applications and practical troubleshooting.
 
 ### Technologies & Tools
-- Windows Server & Active Directory
-- Windows 10
+
+**IT & Infrastructure**
+- Windows Server & Windows 10
+- Active Directory & Group Policy
 - Networking Fundamentals
 - VirtualBox & Cisco Packet Tracer
-- Git & GitHub
+
+**Cybersecurity**
+- Cybersecurity Fundamentals
+- Identity & Access Management
+
+**Development**
 - JavaScript, React & Java
+- HTML & CSS
+- Tailwind CSS
+- Git & GitHub
 
 ### Featured Projects
 - [Shozi Technologies IT Infrastructure](https://github.com/SoulOfSyntax/shozi-technologies-it-infrastructure)
