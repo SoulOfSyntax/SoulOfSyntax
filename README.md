@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hey, I'm Brian Shozi 👋
 
-<!--
-**SoulOfSyntax/SoulOfSyntax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring IT Support Technician | Systems Administration | IT Infrastructure
 
-Here are some ideas to get you started:
+I'm building my skills through hands-on IT projects, simulated business environments and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My current focus is understanding how business IT environments operate — from user management and networking to troubleshooting and system administration.
+
+---
+
+### 🖥️ What I'm Working On
+
+- **Shozi Technologies IT Infrastructure** — Building a simulated business IT environment using Windows Server, Active Directory and Group Policy.
+- **IT Support Home Lab** — Practising Windows troubleshooting, networking and technical support scenarios.
+- **Software Development** — Building practical applications using JavaScript, React and other technologies.
+
+### 🛠️ Technologies & Tools
+
+**IT & Infrastructure**
+- Windows 10 / Windows Server 2022
+- Active Directory
+- Group Policy
+- Networking Fundamentals
+- VirtualBox
+- Cisco Packet Tracer
+
+**Development**
+- JavaScript
+- React
+- Java
+- HTML & CSS
+- Tailwind CSS
+- Git & GitHub
+
+### 📜 Certifications & Learning
+
+- Cisco IT Customer Support Basics
+- Cisco Networking Academy — IT Support Specialist (in progress)
+
+### 🎓 Education
+
+**BSc in Informatics — UNISA**
+
+Starting 2027.
+
+---
+
+### 📂 Featured Projects
+
+- [Shozi Technologies IT Infrastructure](https://github.com/SoulOfSyntax/shozi-technologies-it-infrastructure)
+- [Ticket Management System](https://github.com/SoulOfSyntax/Ticket-System-II)
+
+---
+
+*Learning by building. Improving through troubleshooting. Growing one practical project at a time.*
