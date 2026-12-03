@@ -1,6 +1,6 @@
 # Hey, I'm Brian Shozi 👋
 
-**Aspiring IT Support | Systems Administration | Cybersecurity | Software Development**
+**Aspiring Software Development | IT Support | Systems Administration | Cybersecurity **
 
 I'm interested in IT support, systems administration and understanding how business IT environments work. I enjoy learning through hands-on projects, building applications and practical troubleshooting.
 
